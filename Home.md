@@ -6,6 +6,6 @@ https://gist.githubusercontent.com/nueh/8252572/raw/1c5992fccf093dcce13572c69801
 
 Save the output without the leading "user:" (otherwise you'll need to specify --username when running hashcat) to hash.txt
 
-### cracking
+### Cracking
 
 hashcat -a 0 -m 7100 --status -o found.txt hash.txt wordlist.txt
